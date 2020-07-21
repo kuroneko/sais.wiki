@@ -1,0 +1,48 @@
+# Common
+
+## Where should I install mods?
+
+Mods can either be placed in a `mods` folder in the SAIS installation directory (except on macOS), or in a `mods` folder in the user-specific preferences directory (see the section for the specific OS).
+
+## Are there any known issues?
+
+* Mods are not particularly well safeguarded right now.  They can use names or strings that are too long for the game's internal buffers resulting in buffer overflows and likely crashes.  (Fixed prepared for 1.7.0).
+  * Some of theses crashes can potentially persist by writing maximum length captain or ship names into the save file.  (Fixed prepared for 1.7.0).
+
+* If something causes SDL2 to fail to get an audio device, SAIS gives up and quits without warning.
+
+# Windows
+
+## Where does my user information and preferences get stored?
+
+This information is stored per user and can be found in `%APPDATA%\FreeSAIS\SAIS`
+
+(Windows will expand `%APPDATA%` in most places to the Roaming AppData directory).
+
+# Linux
+
+## Where does my user information and preferences get stored?
+
+This information is stored per user and can be found in `~/.local/share/SAIS`
+
+## What libraries do I need installed to run the Linux binary?
+
+* SDL2
+* SDL2_mixer
+* physfs
+* libstdc++6
+
+On Ubuntu 20.04, the corresponding packages are:
+
+* `libsdl2-2.0-0`
+* `libsdl2_mixer-2.0-0`
+* `libphysfs`
+* `libstdc++6`
+
+# macOS
+
+## Where does my user information and preferences get stored?
+
+This information is stored per user and can be found in `~/Library/Application Support/SAIS`
+
+## 
