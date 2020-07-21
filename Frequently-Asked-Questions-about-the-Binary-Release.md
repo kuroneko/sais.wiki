@@ -11,6 +11,16 @@ Mods can either be placed in a `mods` folder in the SAIS installation directory 
 
 * If something causes SDL2 to fail to get an audio device, SAIS gives up and quits without warning.
 
+## SAIS just quit without warning.  Is there anywhere I can find out why?
+
+SAIS GPL emits debug information through the [SDL_Log](https://wiki.libsdl.org/CategoryLog) mechanism, including the internal error message when it gets a failure from SDL.  These can be reasonably informative.
+
+On Windows, you'll need to use a tool like [SysInternals DebugView](https://docs.microsoft.com/en-us/sysinternals/downloads/debugview) to see this information.
+
+On macOS, it will be recorded in Console.app.
+
+On Linux, you'll be able to capture it by starting SAIS from a terminal.
+
 # Windows
 
 ## Where does my user information and preferences get stored?
