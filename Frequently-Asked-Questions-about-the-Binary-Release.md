@@ -45,4 +45,6 @@ On Ubuntu 20.04, the corresponding packages are:
 
 This information is stored per user and can be found in `~/Library/Application Support/SAIS`
 
-## 
+## How do I right click using standard Apple peripherals?
+
+At this time you'll need to enable the secondary click option in the appropriate panel of System Preferences - as Control is used to bring up the magnifier, we can't use the support in SDL2 for simulated right-click via Control-Click.
